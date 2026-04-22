@@ -1,0 +1,281 @@
+<div class="nav flex-column">
+  <a href="#" class="nav-link active" data-tab="home-tab">
+    <i class="bi bi-house-door"></i> 首页
+  </a>
+  <a href="#" class="nav-link" data-tab="image-tab">
+    <i class="bi bi-image"></i> 文生图
+  </a>
+  <a href="#" class="nav-link" data-tab="video-tab">
+    <i class="bi bi-film"></i> 文生视频
+  </a>
+  <a href="#" class="nav-link" data-tab="membership-tab" id="membershipNavLink">
+    <i class="bi bi-star"></i> 会员升级
+  </a>
+  <!-- 添加样式统一的登录按钮 -->
+  <a href="javascript:void(0)" class="nav-link" id="sidebarLoginBtn">
+    <i class="bi bi-box-arrow-in-right"></i> 立即登录
+  </a>
+  <a href="#" class="nav-link d-none" id="logoutLink">
+    <i class="bi bi-box-arrow-left"></i> 退出登录
+  </a>
+</div>
+
+<!-- 首页标签页 -->
+<div id="home-tab" class="tab-content active w-100">
+  <div class="container-fluid px-4">
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="app-card">
+          <div class="app-card-header d-flex justify-content-between align-items-center">
+            <h5 class="app-card-title">
+              <i class="bi bi-images me-2"></i>精选作品
+            </h5>
+            <div class="btn-group">
+              <button type="button" class="btn btn-sm btn-outline-primary active" data-filter="all">全部</button>
+              <button type="button" class="btn btn-sm btn-outline-primary" data-filter="image">图片</button>
+              <button type="button" class="btn btn-sm btn-outline-primary" data-filter="video">视频</button>
+            </div>
+          </div>
+          <div class="app-card-body">
+            <div class="row g-4 featured-gallery">
+              <!-- 图片作品 -->
+              <div class="col-md-4 gallery-item" data-type="image">
+                <div class="card h-100 border-0 shadow-sm">
+                  <img src="https://source.unsplash.com/random/300x200?nature" class="card-img-top" alt="自然风景">
+                  <div class="card-body">
+                    <h6 class="card-title">自然风景</h6>
+                    <p class="card-text small text-muted">绿色山谷与湖泊，宁静自然风光</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                    <small class="text-muted">2023-05-15</small>
+                    <span class="badge bg-primary rounded-pill">风景</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col-md-4 gallery-item" data-type="image">
+                <div class="card h-100 border-0 shadow-sm">
+                  <img src="https://source.unsplash.com/random/300x200?city" class="card-img-top" alt="城市夜景">
+                  <div class="card-body">
+                    <h6 class="card-title">城市夜景</h6>
+                    <p class="card-text small text-muted">灯光璀璨的现代都市夜景</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                    <small class="text-muted">2023-06-20</small>
+                    <span class="badge bg-primary rounded-pill">城市</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col-md-4 gallery-item" data-type="image">
+                <div class="card h-100 border-0 shadow-sm">
+                  <img src="https://source.unsplash.com/random/300x200?abstract" class="card-img-top" alt="抽象艺术">
+                  <div class="card-body">
+                    <h6 class="card-title">抽象艺术</h6>
+                    <p class="card-text small text-muted">色彩绚丽的现代抽象艺术作品</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                    <small class="text-muted">2023-07-10</small>
+                    <span class="badge bg-primary rounded-pill">艺术</span>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- 视频作品 -->
+              <div class="col-md-6 gallery-item" data-type="video">
+                <div class="card h-100 border-0 shadow-sm">
+                  <div class="card-video-container position-relative">
+                    <video class="card-img-top" poster="https://source.unsplash.com/random/400x300?ocean" controls>
+                      <source src="#" type="video/mp4">
+                      您的浏览器不支持视频标签
+                    </video>
+                    <div class="play-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                      <i class="bi bi-play-circle-fill text-white fs-1"></i>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <h6 class="card-title">海洋生态</h6>
+                    <p class="card-text small text-muted">探索神秘的海底世界与多彩的海洋生物</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                    <small class="text-muted">2023-08-05</small>
+                    <span class="badge bg-danger rounded-pill">视频</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col-md-6 gallery-item" data-type="video">
+                <div class="card h-100 border-0 shadow-sm">
+                  <div class="card-video-container position-relative">
+                    <video class="card-img-top" poster="https://source.unsplash.com/random/400x300?space" controls>
+                      <source src="#" type="video/mp4">
+                      您的浏览器不支持视频标签
+                    </video>
+                    <div class="play-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                      <i class="bi bi-play-circle-fill text-white fs-1"></i>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <h6 class="card-title">太空探索</h6>
+                    <p class="card-text small text-muted">宇宙星系与行星的壮观景象</p>
+                  </div>
+                  <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                    <small class="text-muted">2023-09-15</small>
+                    <span class="badge bg-danger rounded-pill">视频</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="row">
+      <div class="col-md-8 mb-4">
+        <div class="app-card">
+          <div class="app-card-header">
+            <h5 class="app-card-title">
+              <i class="bi bi-trophy me-2"></i>用户优秀作品
+            </h5>
+          </div>
+          <div class="app-card-body">
+            <div class="row row-cols-1 row-cols-md-2 g-4 user-gallery">
+              <!-- 用户作品展示 -->
+              <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                  <img src="https://source.unsplash.com/random/300x200?fantasy" class="card-img-top" alt="奇幻世界">
+                  <div class="card-body">
+                    <h6 class="card-title d-flex justify-content-between">
+                      <span>奇幻世界</span>
+                      <small class="text-muted">by 用户_A</small>
+                    </h6>
+                    <p class="card-text small">魔法森林与神秘生物的幻想世界</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                  <img src="https://source.unsplash.com/random/300x200?technology" class="card-img-top" alt="科技未来">
+                  <div class="card-body">
+                    <h6 class="card-title d-flex justify-content-between">
+                      <span>科技未来</span>
+                      <small class="text-muted">by 用户_B</small>
+                    </h6>
+                    <p class="card-text small">未来城市与先进科技的想象</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                  <div class="card-video-container position-relative">
+                    <video class="card-img-top" poster="https://source.unsplash.com/random/300x200?seasons" controls>
+                      <source src="#" type="video/mp4">
+                      您的浏览器不支持视频标签
+                    </video>
+                    <div class="play-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                      <i class="bi bi-play-circle-fill text-white fs-1"></i>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <h6 class="card-title d-flex justify-content-between">
+                      <span>四季变换</span>
+                      <small class="text-muted">by 用户_C</small>
+                    </h6>
+                    <p class="card-text small">一棵树在四季中的变化过程</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="col">
+                <div class="card h-100 border-0 shadow-sm">
+                  <div class="card-video-container position-relative">
+                    <video class="card-img-top" poster="https://source.unsplash.com/random/300x200?animals" controls>
+                      <source src="#" type="video/mp4">
+                      您的浏览器不支持视频标签
+                    </video>
+                    <div class="play-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                      <i class="bi bi-play-circle-fill text-white fs-1"></i>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <h6 class="card-title d-flex justify-content-between">
+                      <span>动物世界</span>
+                      <small class="text-muted">by 用户_D</small>
+                    </h6>
+                    <p class="card-text small">野生动物的生活日常</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4 mb-4">
+        <div class="app-card">
+          <div class="app-card-header">
+            <h5 class="app-card-title">
+              <i class="bi bi-info-circle me-2"></i>平台动态
+            </h5>
+          </div>
+          <div class="app-card-body">
+            <div class="list-group list-group-flush">
+              <a href="#" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                  <h6 class="mb-1">新增高级模型支持</h6>
+                  <small class="text-muted">3天前</small>
+                </div>
+                <p class="mb-1 small">平台新增三种高级AI模型，提供更精细的生成效果</p>
+              </a>
+              <a href="#" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                  <h6 class="mb-1">每周精选作品公布</h6>
+                  <small class="text-muted">1周前</small>
+                </div>
+                <p class="mb-1 small">查看本周用户生成的精彩作品，获取创作灵感</p>
+              </a>
+              <a href="#" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                  <h6 class="mb-1">新手教程上线</h6>
+                  <small class="text-muted">2周前</small>
+                </div>
+                <p class="mb-1 small">详细图文教程，帮助新用户快速上手AI创作</p>
+              </a>
+              <a href="#" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                  <h6 class="mb-1">视频生成功能升级</h6>
+                  <small class="text-muted">1个月前</small>
+                </div>
+                <p class="mb-1 small">视频生成模型升级，支持更长时长和更高分辨率</p>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="app-card mt-4">
+          <div class="app-card-header">
+            <h5 class="app-card-title">
+              <i class="bi bi-lightning me-2"></i>快速入门
+            </h5>
+          </div>
+          <div class="app-card-body">
+            <div class="d-grid gap-2">
+              <a href="#" class="btn btn-outline-primary" onclick="document.querySelector('[data-tab=image-tab]').click()">
+                <i class="bi bi-image me-2"></i>开始创建图像
+              </a>
+              <a href="#" class="btn btn-outline-primary" onclick="document.querySelector('[data-tab=video-tab]').click()">
+                <i class="bi bi-film me-2"></i>开始创建视频
+              </a>
+              <a href="#" class="btn btn-outline-info">
+                <i class="bi bi-book me-2"></i>查看使用教程
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div> 
